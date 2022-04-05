@@ -6,7 +6,7 @@ I came up with some areas that will match the theme of my map that the player ha
 
 ***
 
-## Lobby
+### Lobby
 The Lobby is where the player starts. It is the intro to the place and the story behind it. They are already met with some enemies as they have overrun the entire place
 
 ### Power Drill Hallway
