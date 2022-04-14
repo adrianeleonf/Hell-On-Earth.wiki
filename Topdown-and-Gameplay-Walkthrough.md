@@ -1,14 +1,14 @@
-### First Floor
+# First Floor
 ![Image2](https://user-images.githubusercontent.com/82416524/163303511-9e59990f-ddbb-4d13-9f96-fc75dd2ebc9c.png)
 
-### Second Floor
+# Second Floor
 ![Image1](https://user-images.githubusercontent.com/82416524/163303549-1fd6d866-79ae-4d5d-a947-1615449b13ca.png)
 
-### Full Map Topdown
+# Full Map Topdown
 ![Image](https://user-images.githubusercontent.com/82416524/163303562-431b5b9f-12f9-41bc-867d-28be0252befd.png)
 
 
-### Walkthrough
+# Walkthrough
 ## First Floor
 ![image](https://user-images.githubusercontent.com/82416524/163304197-9e55a762-f752-4780-9365-da48a5c2b354.png)
 First, the player is met with a closed door to his left. The door will be marked blue to signify the player that he must first get a blue key. To get that key the player only has one way to go. He must go through the Drill hallway where he will meet various zombie enemies. other enemies will be shooting him from the rafters above him to increase the level of difficulty and make the fights more interesting. After going through the drill hallway, the player will be at the portal access room, but the door will be closed. There will also be another door to his right which will be a shortcut that the player unlocks later in the game. he is then given access to the previous door that was behind him, where he is capable of moving on to the rafters area. 
