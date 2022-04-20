@@ -1,1 +1,1 @@
-Welcome to the Quake-Single-Player wiki!
+# Welcome to Hell On Earth Wiki
