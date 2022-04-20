@@ -20,6 +20,7 @@ I tested a few jumps and concluded that the longest jump a player can do without
 I tested zombies as hordes that are easy to take out with a grenade launcher. I also tested them with a level of verticality to them so they can serve as a ranged enemy. With the added verticality, they are more difficult to take out but they are not impossible. 
 
 ![image](https://user-images.githubusercontent.com/82416524/164127282-1a7df7d7-3aea-4542-b5af-dd29fcd4fb07.png)
-I tested a Sharlath as an enemy encountered 
+I tested a Sharlath as an enemy encountered that staffing around pillars is the best way to deal with their homing attack
 
 ![image](https://user-images.githubusercontent.com/82416524/164127306-87dc39d2-dcf5-4b25-87f6-366c4da53bef.png)
+While testing the monster hell knight I concluded that fighting around a pillar for the cover of some sort is the best way to deal with them to dodge their ranged attacks and keep them within fighting distance. 
